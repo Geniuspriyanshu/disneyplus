@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Disney+ Hotstar Clone</title>
+  <link rel="stylesheet" href="Disney.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body style="background: url('./images/Background\ webimage.jpeg') no-repeat center center/cover;"> <!-- BACKGROUND -->
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <img src="./images/logo.png" alt="Disney+ Logo" class="brand-logo" />
+    <ul class="nav-links">
+      <li class="nav-items">TV</li>
+      <li class="nav-items">Movies</li>
+      <li class="nav-items">Sports</li>
+      <li class="nav-items">Disney+</li>
+    </ul>
+    <div class="right-container">
+      <input type="text" class="search-box" placeholder="Search">
+      <button class="sub-btn">Subscribe</button>
+      <a href="#" class="login-link">Login</a>
+    </div>
+  </nav>
+
+  <!-- SLIDER -->
+  <div class="carousel-container">
+    <div class="carousel">
+      <!-- Slides will be added dynamically by Disney.js -->
+    </div>
+  </div>
+
+  <!-- BRAND VIDEO CARDS -->
+  <div class="video-card-container">
+    <div class="video-card">
+      <img src="./images/disney.PNG" alt="Disney" class="video-card-image" />
+      <video src="./videos/disney.mp4" muted loop autoplay playsinline></video>
+    </div>
+    <div class="video-card">
+      <img src="./images/pixar.PNG" alt="Pixar" class="video-card-image" />
+      <video src="./videos/pixar.mp4" muted loop autoplay playsinline></video>
+    </div>
+    <div class="video-card">
+      <img src="./images/marvel.PNG" alt="Marvel" class="video-card-image" />
+      <video src="./videos/marvel.mp4" muted loop autoplay playsinline></video>
+    </div>
+    <div class="video-card">
+      <img src="./images/star-wars.PNG" alt="Star Wars" class="video-card-image" />
+      <video src="./videos/star-war.mp4" muted loop autoplay playsinline></video>
+    </div>
+    <div class="video-card">
+      <img src="./images/geographic.PNG" alt="National Geographic" class="video-card-image" />
+      <video src="./videos/geographic.mp4" muted loop autoplay playsinline></video>
+    </div>
+  </div>
+
+  <!-- MOVIE POSTERS -->
+  <h1 class="title">Recommended For You</h1>
+  <div class="movies-list">
+    <button class="pre-btn" aria-label="Scroll left"><img src="./images/pre.png" alt="Prev"></button>
+    <button class="nxt-btn" aria-label="Scroll right"><img src="./images/nxt.png" alt="Next"></button>
+
+    <div class="card-container">
+      <!-- 12 posters -->
+      <div class="card"><img src="./images/poster 1.png" class="card-img" alt="Poster 1">
+        <div class="card-body">
+          <h2 class="name">Movie 1</h2>
+          <p class="des">Description</p><button class="watchlist-btn">Add to Watchlist</button>
+        </div>
+      </div>
+      <div class="card"><img src="./images/poster 2.png" class="card-img" alt="Poster 2">
+        <div class="card-body">
+          <h2 class="name">Movie 2</h2>
+          <p class="des">Description</p><button class="watchlist-btn">Add to Watchlist</button>
+        </div>
+      </div>
+      <div class="card"><img src="./images/poster 3.png" class="card-img" alt="Poster 3">
+        <div class="card-body">
+          <h2 class="name">Movie 3</h2>
+          <p class="des">Description</p><button class="watchlist-btn">Add to Watchlist</button>
+        </div>
+      </div>
+      <div class="card"><img src="./images/poster 4.png" class="card-img" alt="Poster 4">
+        <div class="card-body">
+          <h2 class="name">Movie 4</h2>
+          <p class="des">Description</p><button class="watchlist-btn">Add to Watchlist</button>
+        </div>
+      </div>
+      <div class="card"><img src="./images/poster 5.png" class="card-img" alt="Poster 5">
+        <div class="card-body">
+          <h2 class="name">Movie 5</h2>
+          <p class="des">Description</p><button class="watchlist-btn">Add to Watchlist</button>
+        </div>
+      </div>
+      <div class="card"><img src="./images/poster 6.png" class="card-img" alt="Poster 6">
+        <div class="card-body">
+          <h2 class="name">Movie 6</h2>
+          <p class="des">Description</p><button class="watchlist-btn">Add to Watchlist</button>
+        </div>
+      </div>
+      <div class="card"><img src="./images/poster 7.png" class="card-img" alt="Poster 7">
+        <div class="card-body">
+          <h2 class="name">Movie 7</h2>
+          <p class="des">Description</p><button class="watchlist-btn">Add to Watchlist</button>
+        </div>
+      </div>
+      <div class="card"><img src="./images/poster 8.png" class="card-img" alt="Poster 8">
+        <div class="card-body">
+          <h2 class="name">Movie 8</h2>
+          <p class="des">Description</p><button class="watchlist-btn">Add to Watchlist</button>
+        </div>
+      </div>
+      <div class="card"><img src="./images/poster 9.png" class="card-img" alt="Poster 9">
+        <div class="card-body">
+          <h2 class="name">Movie 9</h2>
+          <p class="des">Description</p><button class="watchlist-btn">Add to Watchlist</button>
+        </div>
+      </div>
+      <div class="card"><img src="./images/poster 10.png" class="card-img" alt="Poster 10">
+        <div class="card-body">
+          <h2 class="name">Movie 10</h2>
+          <p class="des">Description</p><button class="watchlist-btn">Add to Watchlist</button>
+        </div>
+      </div>
+      <div class="card"><img src="./images/poster 11.png" class="card-img" alt="Poster 11">
+        <div class="card-body">
+          <h2 class="name">Movie 11</h2>
+          <p class="des">Description</p><button class="watchlist-btn">Add to Watchlist</button>
+        </div>
+      </div>
+      <div class="card"><img src="./images/poster 12.png" class="card-img" alt="Poster 12">
+        <div class="card-body">
+          <h2 class="name">Movie 12</h2>
+          <p class="des">Description</p><button class="watchlist-btn">Add to Watchlist</button>
+        </div>
+      </div>
+      <div class="card"><img src="./images/poster 13.jpg" class="card-img" alt="Poster 13">
+        <div class="card-body">
+          <h2 class="name">Movie 13</h2>
+          <p class="des">Description</p><button class="watchlist-btn">Add to Watchlist</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="Disney.js"></script>
+</body>
+
+</html>

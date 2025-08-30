@@ -1,0 +1,181 @@
+/* General reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #0c111b;
+  font-family: 'Roboto', sans-serif;
+  color: #fff;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 10px 4%;
+  background: #0c111b;
+  z-index: 1000;
+}
+.brand-logo {
+  height: 60px;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+.nav-items {
+  cursor: pointer;
+}
+.right-container {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.search-box {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 4px;
+}
+.sub-btn {
+  background-color: #1f80e0;
+  color: #fff;
+  padding: 6px 12px;
+  border: none;
+  cursor: pointer;
+}
+.login-link {
+  color: #fff;
+  text-decoration: none;
+}
+
+/* SLIDER */
+.carousel-container {
+  position: relative;
+  width: 100%;
+  height: 450px;
+  padding: 20px 0;
+  overflow: hidden;
+  margin-top: 80px;
+}
+.carousel {
+  display: flex;
+  width: 92%;
+  height: 100%;
+  position: relative;
+  margin: auto;
+}
+.slider {
+  min-width: 100%;
+  transition: transform 0.5s ease-in-out;
+  position: relative;
+}
+.slider img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.slide-content {
+  position: absolute;
+  bottom: 40px;
+  left: 50px;
+  max-width: 40%;
+}
+.movie-title {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+.movie-des {
+  font-size: 1rem;
+}
+
+/* VIDEO CARDS */
+.video-card-container {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 4%;
+}
+.video-card {
+  position: relative;
+  width: 18%;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+}
+.video-card img {
+  width: 100%;
+  display: block;
+  transition: opacity 0.3s;
+}
+.video-card video {
+  width: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.video-card:hover img {
+  opacity: 0;
+}
+
+/* MOVIE LIST */
+.title {
+  margin: 20px 4%;
+  font-size: 1.5rem;
+}
+.movies-list {
+  position: relative;
+  margin: 0 4%;
+}
+.pre-btn, .nxt-btn {
+  position: absolute;
+  top: 40%;
+  background: rgba(0,0,0,0.5);
+  border: none;
+  cursor: pointer;
+  z-index: 10;
+}
+.pre-btn { left: 0; }
+.nxt-btn { right: 0; }
+.card-container {
+  display: flex;
+  overflow-x: scroll;
+  scroll-behavior: smooth;
+  gap: 15px;
+  padding: 10px 0;
+}
+.card-container::-webkit-scrollbar { display: none; }
+.card {
+  min-width: 200px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #1f1f1f;
+}
+.card-img {
+  width: 100%;
+}
+.card-body {
+  padding: 10px;
+}
+.name {
+  font-size: 1.2rem;
+  margin-bottom: 5px;
+}
+.des {
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+}
+.watchlist-btn {
+  background: #1f80e0;
+  color: #fff;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+  border-radius: 4px;
+}
